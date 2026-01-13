@@ -1,5 +1,5 @@
 const name = "Waqas";
 
 function sayName() {
-  console.log("My name is " + name);
+  console.log(`My name is ${name}`);
 }
